@@ -1,0 +1,6 @@
+#dev/creator=tubakhxn
+numpy
+opencv-python
+mujoco>=3.0
+mediapipe>=0.10.14,<0.10.22 ; python_version < "3.13"
+mediapipe ; python_version >= "3.13"
