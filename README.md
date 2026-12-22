@@ -1,5 +1,7 @@
 # Go1 Gesture Control (MuJoCo + MediaPipe)
 
+<img width="1920" height="1200" alt="Screenshot 2026-12-22 130114" src="https://github.com/user-attachments/assets/bf98a6d5-ac53-454a-b6dd-b30272da084d" />
+
 Control a simulated Unitree Go1 robot dog with your hand through your webcam. Simulation only, no real robot needed.
 
 ## What it has
