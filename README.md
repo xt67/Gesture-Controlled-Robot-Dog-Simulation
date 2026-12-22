@@ -1,7 +1,5 @@
 # Go1 Gesture Control (MuJoCo + MediaPipe)
 
-Developer / creator: **tubakhxn**
-
 Control a simulated Unitree Go1 robot dog with your hand through your webcam. Simulation only, no real robot needed.
 
 ## What it has
